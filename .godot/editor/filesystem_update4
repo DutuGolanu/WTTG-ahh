@@ -1,2 +1,6 @@
+res://Scenes/player.tscn
 res://Scripts/enemies/noir.gd
 res://Scenes/noir.tscn
+res://Scenes/scena_test.tscn
+res://Scripts/scena_test.gd
+res://Scripts/character_body_2d.gd
