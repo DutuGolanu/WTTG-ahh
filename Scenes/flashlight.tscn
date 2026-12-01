@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://bebca44ttha2j"]
 
-[ext_resource type="Script" uid="uid://bwrrnagmuq0nw" path="res://Scripts.flashlight.gd" id="1_nnxok"]
+[ext_resource type="Script" uid="uid://bwrrnagmuq0nw" path="res://Scripts/Scripts.flashlight.gd" id="1_nnxok"]
 [ext_resource type="Texture2D" uid="uid://ct6bhctkmyosj" path="res://Assets/lanterna_icon.png" id="2_h3kvc"]
+
 
 [sub_resource type="Gradient" id="Gradient_h3kvc"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
