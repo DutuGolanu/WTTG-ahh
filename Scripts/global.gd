@@ -1,5 +1,6 @@
 extends Node
 
+var hidden :bool = false
 var screen_width = 1280
 var screen_height = 720
 
