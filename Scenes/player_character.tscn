@@ -57,6 +57,14 @@ radius = 38.078865
 [node name="PlayerCharacter" type="CharacterBody2D" unique_id=1444347173]
 script = ExtResource("1_cmdk4")
 
+[node name="Flashlight" parent="." unique_id=573605052 instance=ExtResource("3_o0f8b")]
+position = Vector2(0, -62)
+scale = Vector2(0.984375, 1.0046875)
+energy = 0.9
+texture = ExtResource("4_wko77")
+offset = Vector2(0, 0)
+texture_scale = 2.5
+
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2085874068]
 position = Vector2(1.1920929e-07, -90.99999)
 scale = Vector2(0.7011718, 0.7011718)
